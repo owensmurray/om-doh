@@ -1,6 +1,6 @@
 cabal-version:       3.0
 name:                om-doh
-version:             0.1.0.6
+version:             0.1.0.7
 synopsis:            om-doh
 -- description:         
 homepage:            https://github.com/owensmurray/om-doh
@@ -24,7 +24,7 @@ library
   -- other-extensions:    
   build-depends:
    , base           >= 4.19.0.0 && < 4.23
-   , base64         >= 1.0      && < 1.1
+   , base64         >= 1.0      && < 2.2
    , bytestring     >= 0.12.0.2 && < 0.13
    , http-api-data  >= 0.6      && < 0.8
    , resolv         >= 0.2.0.2  && < 0.3
